@@ -15,8 +15,8 @@ importers:
         specifier: ^1.21.1
         version: 1.21.1
       caniuse-lite:
-        specifier: ^1.0.30001828
-        version: 1.0.30001828
+        specifier: ^1.0.30001829
+        version: 1.0.30001829
       clipboard:
         specifier: ^2.0.11
         version: 2.0.11
@@ -83,13 +83,13 @@ importers:
         version: 8.1.4(@babel/core@8.1.4)
       '@rspack/cli':
         specifier: ^2.3.4
-        version: 2.3.4(@rspack/core@2.3.4)(@rspack/dev-server@2.2.2(@rspack/core@2.3.4))
+        version: 2.3.4(@rspack/core@2.3.4)(@rspack/dev-server@2.2.3(@rspack/core@2.3.4))
       '@rspack/core':
         specifier: ^2.3.4
         version: 2.3.4
       '@rspack/dev-server':
-        specifier: ^2.2.2
-        version: 2.2.2(@rspack/core@2.3.4)
+        specifier: ^2.2.3
+        version: 2.2.3(@rspack/core@2.3.4)
       '@vue/compiler-sfc':
         specifier: ^3.5.46
         version: 3.5.46
@@ -822,8 +822,8 @@ packages:
       '@rspack/core':
         optional: true
 
-  '@rspack/dev-server@2.2.2':
-    resolution: {integrity: sha512-pK4V9YJW8dkfjy6WYJ2T6DrPkcIn2yjA1HiaU146141j8UCxHok5lsplyqudLzerOhvwqMrNFmnsuXLnFbfn4Q==}
+  '@rspack/dev-server@2.2.3':
+    resolution: {integrity: sha512-MGv34e1xJaTLUUNVMFv5t1jKAO91POds8Tr0dg65XEO7a3BT3Vyw4XqfQEV9JmwZSg/6kw0NzfcDZz+ZxtN/9Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rspack/core': ^2.0.0
@@ -1184,8 +1184,8 @@ packages:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
 
-  caniuse-lite@1.0.30001828:
-    resolution: {integrity: sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==}
+  caniuse-lite@1.0.30001829:
+    resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -3005,11 +3005,11 @@ snapshots:
       '@rspack/binding-win32-ia32-msvc': 2.3.4
       '@rspack/binding-win32-x64-msvc': 2.3.4
 
-  '@rspack/cli@2.3.4(@rspack/core@2.3.4)(@rspack/dev-server@2.2.2(@rspack/core@2.3.4))':
+  '@rspack/cli@2.3.4(@rspack/core@2.3.4)(@rspack/dev-server@2.2.3(@rspack/core@2.3.4))':
     dependencies:
       '@rspack/core': 2.3.4
     optionalDependencies:
-      '@rspack/dev-server': 2.2.2(@rspack/core@2.3.4)
+      '@rspack/dev-server': 2.2.3(@rspack/core@2.3.4)
 
   '@rspack/core@2.3.4':
     dependencies:
@@ -3019,7 +3019,7 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.3.4
 
-  '@rspack/dev-server@2.2.2(@rspack/core@2.3.4)':
+  '@rspack/dev-server@2.2.3(@rspack/core@2.3.4)':
     dependencies:
       '@rspack/core': 2.3.4
       '@rspack/dev-middleware': 2.0.6(@rspack/core@2.3.4)
@@ -3408,7 +3408,7 @@ snapshots:
   browserslist@4.28.2:
     dependencies:
       baseline-browser-mapping: 2.10.21
-      caniuse-lite: 1.0.30001828
+      caniuse-lite: 1.0.30001829
       electron-to-chromium: 1.5.344
       node-releases: 2.0.38
       update-browserslist-db: 1.2.3(browserslist@4.28.2)
@@ -3434,7 +3434,7 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
 
-  caniuse-lite@1.0.30001828: {}
+  caniuse-lite@1.0.30001829: {}
 
   chalk@4.1.2:
     dependencies:
