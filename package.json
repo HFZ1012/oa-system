@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "caniuse-lite": "^1.0.30001835",
     "clipboard": "^2.0.11",
     "core-js": "^3.52.0",
@@ -55,7 +55,7 @@
     "@babel/preset-env": "^8.1.5",
     "@rspack/cli": "^2.3.7",
     "@rspack/core": "^2.3.7",
-    "@rspack/dev-server": "^2.2.3",
+    "@rspack/dev-server": "^2.2.4",
     "@vue/compiler-sfc": "^3.5.48",
     "archiver": "^8.0.0",
     "babel-loader": "^10.1.1",
